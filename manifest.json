@@ -1,0 +1,19 @@
+{
+  "manifest_version": 2,
+  "name": "Kobo2Zotero",
+  "version": "0.2.0",
+  "description": "Importe les surlignages d'une liseuse Kobo branchée en USB dans Zotero",
+  "author": "axelle-abbadie",
+  "icons": {
+    "48": "kobo.svg",
+    "96": "kobo.svg"
+  },
+  "applications": {
+    "zotero": {
+      "id": "kobo2zotero@zotero-plugin",
+      "update_url": "https://raw.githubusercontent.com/core-hn/kobo2zotero/main/update.json",
+      "strict_min_version": "6.999",
+      "strict_max_version": "10.0.*"
+    }
+  }
+}
