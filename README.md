@@ -1,8 +1,8 @@
 # Kobo2Zotero
 
 [![Zotero](https://img.shields.io/badge/Zotero-10.0.10-red)](#compatibility)
-[![Release](https://img.shields.io/github/v/release/core-hn/kobo2zotero?display_name=tag)](../../releases)
-[![License](https://img.shields.io/github/license/core-hn/kobo2zotero)](./LICENSE)
+[![Release](https://img.shields.io/github/v/release/core-hn/KOBO2Zotero?display_name=tag)](../../releases)
+[![License](https://img.shields.io/github/license/core-hn/KOBO2Zotero)](./LICENSE)
 
 Import highlights and notes from a **Kobo** e-reader, plugged in over USB, into **Zotero**.
 

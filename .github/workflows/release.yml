@@ -40,7 +40,7 @@ jobs:
           MIN=$(jq -r .applications.zotero.strict_min_version manifest.json)
           MAX=$(jq -r .applications.zotero.strict_max_version manifest.json)
           jq --arg v "${{ steps.version.outputs.version }}" \
-             --arg link "https://github.com/core-hn/kobo2zotero/releases/download/${{ steps.version.outputs.tag }}/kobo2zotero.xpi" \
+             --arg link "https://github.com/core-hn/KOBO2Zotero/releases/download/${{ steps.version.outputs.tag }}/kobo2zotero.xpi" \
              --arg min "$MIN" --arg max "$MAX" \
              '.addons["kobo2zotero@zotero-plugin"].updates = [{
                 version: $v,
